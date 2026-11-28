@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdelfattah Abdelhamed | Security tooling developer: 4T-RECON, 4T-LINK, headgrade</title>
+<meta name="description" content="Security tooling developer building defensive tools: a Python CLI for DNS, TLS and HTTP audits, a browser-based URL risk analyzer, and other open source tools."><meta name="keywords" content="cybersecurity tools, defensive security, HTTP security headers, URL analysis, DNS audit, TLS, Python, open source">
+<meta name="author" content="Abdelfattah Abdelhamed"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#0a0e17">
+<link rel="canonical" href="https://devabdelfatah.github.io/en/">
+<link rel="alternate" hreflang="ar" href="https://devabdelfatah.github.io/"><link rel="alternate" hreflang="en" href="https://devabdelfatah.github.io/en/"><link rel="alternate" hreflang="x-default" href="https://devabdelfatah.github.io/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Abdelfattah Abdelhamed"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:title" content="Abdelfattah Abdelhamed | Security tooling developer"><meta property="og:description" content="Open source defensive tools: DNS, TLS and HTTP audits, and URL risk analysis."><meta property="og:url" content="https://devabdelfatah.github.io/en/">
+<meta property="og:image" content="https://devabdelfatah.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Abdelfattah Abdelhamed, security tooling developer">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Abdelfattah Abdelhamed | Security tooling developer"><meta name="twitter:description" content="Open source defensive tools: DNS, TLS and HTTP audits, and URL risk analysis."><meta name="twitter:image" content="https://devabdelfatah.github.io/og.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "name": "Abdelfattah Abdelhamed", "alternateName": "DevAbdelfatah", "url": "https://devabdelfatah.github.io/", "jobTitle": "Security tooling developer", "sameAs": ["https://github.com/DevAbdelfatah"], "knowsAbout": ["Cybersecurity tooling", "DNS", "TLS", "HTTP security headers", "Phishing detection"]}, {"@type": "WebSite", "name": "Abdelfattah Abdelhamed", "url": "https://devabdelfatah.github.io/", "inLanguage": "en"}]}</script>
+<script>try{var l=localStorage.getItem('dev-lang');if(l&&l!=='en')location.replace('../'+('en'==='ar'?'en/':''))}catch(x){}</script>
+<style>
+:root{color-scheme:dark;--bg:#0a0e17;--panel:#111826;--panel2:#0c111c;--line:rgba(255,255,255,.1);--text:#eef2ff;--muted:#a3b0c8;--accent:#70f0c0;--accent2:#6cc8ff}
+:root[data-theme=light]{color-scheme:light;--bg:#f3f6fb;--panel:#fff;--panel2:#eaf0f8;--line:rgba(10,20,40,.12);--text:#101828;--muted:#4b566c;--accent:#0a8a62;--accent2:#1b64c0}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Cairo',system-ui,'Segoe UI',Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.85;overflow-x:hidden}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.ic{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900}.logo i{width:38px;height:38px;border-radius:12px;background:linear-gradient(140deg,#8affd2,#4ea8ff);display:grid;place-items:center;color:#07131b;font-style:normal}
+nav{display:flex;align-items:center;gap:18px;font-size:.92rem;color:var(--muted)}nav a:hover{color:var(--text)}
+.ib{height:40px;min-width:40px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;font:inherit;font-weight:700;font-size:.85rem;color:var(--text)}
+.hero{padding:84px 0 56px}.pill{display:inline-block;padding:4px 16px;border:1px solid var(--line);border-radius:99px;color:var(--accent);font-size:.85rem;margin-bottom:22px}
+h1{font-size:clamp(1.9rem,5vw,3.4rem);line-height:1.45;font-weight:900;max-width:860px}
+.lead{color:var(--muted);max-width:720px;margin-top:20px;font-size:1.05rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:13px;font-weight:800;background:linear-gradient(110deg,#87ffd2,#6cc8ff);color:#07131b}
+.btn.g{background:var(--panel);color:var(--text);border:1px solid var(--line)}
+section.s{padding:56px 0 0}.title h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900}.title p{color:var(--muted);margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:1.15rem;direction:ltr;text-align:start}.card p{color:var(--muted);font-size:.93rem;flex:1}
+.meta{font-size:.8rem;color:var(--muted)}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.links a{display:inline-flex;align-items:center;gap:6px;font-size:.88rem;font-weight:700;color:var(--accent);padding:6px 12px;border:1px solid var(--line);border-radius:10px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;margin-top:28px}
+figure{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}figure img{width:100%;height:auto;display:block}
+figcaption{padding:12px 16px;font-size:.88rem;color:var(--muted)}
+ul.pr{list-style:none;padding:0;margin-top:22px;display:grid;gap:12px}ul.pr li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.contact{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:30px;margin-top:22px;text-align:center}
+footer{margin-top:72px;border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.9rem;text-align:center}
+.skip{position:absolute;inset-inline-start:-999px;top:8px;background:var(--accent);color:#07131b;padding:8px 14px;border-radius:8px;z-index:99}.skip:focus{inset-inline-start:8px}
+@media(max-width:720px){nav a{display:none}.hero{padding-top:52px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 010 18z" fill="currentColor"/></symbol>
+<symbol id="i-lang" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></symbol>
+<symbol id="i-gh" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.500"/><circle cx="6" cy="18" r="2.500"/><circle cx="18" cy="8" r="2.500"/><path d="M6 8.500v7M18 10.500c0 4-6 3-11 6"/></symbol>
+</defs></svg>
+<a class="skip" href="#projects">Skip to content</a>
+<header><div class="wrap bar">
+<a class="logo" href="https://devabdelfatah.github.io/en/" aria-label="Abdelfattah Abdelhamed"><i><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></i><span>DevAbdelfatah</span></a>
+<nav><a href="#projects">Projects</a><a href="#shots">Screenshots</a><a href="#principles">Principles</a><a href="#contact">Contact</a>
+<button class="ib" id="lb" type="button" lang="ar" aria-label="التبديل إلى العربية"><svg class="ic" aria-hidden="true"><use href="#i-lang"/></svg><span>العربية</span></button>
+<button class="ib" id="tb" type="button" aria-label="Toggle dark and light mode"><svg class="ic" aria-hidden="true"><use href="#i-theme"/></svg></button></nav>
+</div></header>
+<main>
+<section class="wrap hero"><span class="pill">Security tooling developer</span><h1>I build tools that show what is exposed and why it matters.</h1><p class="lead">I work on the defensive side: a command-line audit for DNS, TLS and HTTP, a browser analyzer that checks links without sending them anywhere, and small open source guides and tools.</p>
+<div class="cta"><a class="btn" href="#projects">See the projects</a><a class="btn g" href="https://github.com/DevAbdelfatah" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>GitHub</a></div></section>
+<section class="wrap s" id="projects"><div class="title"><h2>Projects</h2><p>Every project is open source under the MIT license on GitHub.</p></div><div class="grid"><article class="card"><h3>4T-RECON</h3><p>Defensive attack-surface audit CLI: DNS, TLS and HTTP checks, passive subdomain discovery, scan history and diff, and HTML, JSON and CSV reports.</p><span class="meta">Language: Python · MIT</span><div class="links"><a href="https://github.com/DevAbdelfatah/4T-RECON" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Source</a></div></article><article class="card"><h3>4T-LINK</h3><p>Browser-based URL risk analyzer: 25+ phishing and brand-impersonation rules, bulk mode, and an Arabic and English interface. The link is never sent to a server.</p><span class="meta">Language: HTML / JavaScript · MIT</span><div class="links"><a href="https://github.com/DevAbdelfatah/4T-LINK" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Source</a><a href="https://devabdelfatah.github.io/4T-LINK/" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg>Live demo</a></div></article><article class="card"><h3>4T-LINK-AI</h3><p>React and Express edition of 4T-LINK with model-assisted explanations and optional threat-intel lookups. In development.</p><span class="meta">Language: TypeScript · MIT</span><div class="links"><a href="https://github.com/DevAbdelfatah/4T-LINK-AI" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Source</a></div></article><article class="card"><h3>headgrade</h3><p>Grades a site&#x27;s HTTP security headers in one request. Python standard library only, with CI-friendly exit codes.</p><span class="meta">Language: Python · MIT</span><div class="links"><a href="https://github.com/DevAbdelfatah/headgrade" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Source</a></div></article><article class="card"><h3>web-hardening-guide</h3><p>Copy-paste fixes for common audit findings: HSTS, CSP, SPF, DMARC, CAA and TLS, with dig, curl and openssl checks.</p><span class="meta">Language: Markdown · MIT</span><div class="links"><a href="https://github.com/DevAbdelfatah/web-hardening-guide" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Source</a></div></article><article class="card"><h3>awesome-defensive-recon</h3><p>A short, hand-picked list of tools and references for defensive attack-surface work: domains, TLS, headers, email auth and secrets.</p><span class="meta">Language: Markdown · MIT</span><div class="links"><a href="https://github.com/DevAbdelfatah/awesome-defensive-recon" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Source</a></div></article></div></section>
+<section class="wrap s" id="shots"><div class="title"><h2>Real screenshots</h2><p>Actual output from the tools, not mock-ups.</p></div><div class="shots"><figure><img src="../img/4t-recon-audit.png" alt="4T-RECON: full audit of example.com from the command line" loading="lazy" width="1000"><figcaption>4T-RECON: full audit of example.com from the command line</figcaption></figure><figure><img src="../img/4t-link-demo.png" alt="4T-LINK: result for a suspicious link" loading="lazy" width="1000"><figcaption>4T-LINK: result for a suspicious link</figcaption></figure><figure><img src="../img/headgrade-demo.png" alt="headgrade: security header grade for example.com" loading="lazy" width="1000"><figcaption>headgrade: security header grade for example.com</figcaption></figure></div></section>
+<section class="wrap s" id="principles"><div class="title"><h2>Principles</h2></div><ul class="pr"><li>Defensive only: no exploit payloads, no password guessing, no evasion.</li><li>Test only what you own or have permission to test.</li><li>Every tool states its limits. A result is guidance, not a verdict.</li><li>Privacy first: what can be analyzed locally stays local.</li></ul></section>
+<section class="wrap s" id="contact"><div class="title"><h2>Contact</h2></div><div class="contact"><p>The best way to reach me is to open an issue in the relevant repository on GitHub, or follow the account.</p><div class="cta" style="justify-content:center"><a class="btn" href="https://github.com/DevAbdelfatah" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>GitHub profile</a></div></div></section>
+</main>
+<footer><div class="wrap">&copy; <span id="yr"></span> Abdelfattah Abdelhamed. Open source under the MIT license.</div></footer>
+<script>
+var r=document.documentElement,L="en",O="../";
+try{localStorage.setItem('dev-lang',L);var t=localStorage.getItem('dev-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');r.dataset.theme=t}catch(x){}
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.getElementById('tb').onclick=function(){var t=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('dev-theme',t)}catch(x){}};
+document.getElementById('lb').onclick=function(){try{localStorage.setItem('dev-lang',L==='ar'?'en':'ar')}catch(x){}location.href=O||'./'};
+</script>
+</body></html>
