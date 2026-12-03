@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-l="ar" data-slug="photographer-demo" data-title-ar="نور استوديو | نموذج موقع مصورة" data-title-en="Noor Studio | Photographer Demo">
+<head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>نور استوديو | نموذج موقع مصورة</title>
+<meta name="description" content="نموذج موقع مصورة أفراح وبورتريه بالعربي والإنجليزي: معرض أعمال بفلترة وخدمات وأسعار. | Bilingual photographer demo: filterable portfolio, services and rates.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;min-height:100vh}img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+html[data-l=en] [lang=ar],html[data-l=ar] [lang=en]{display:none!important}
+.wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:20px}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+:root{--bg:#0a0a0b;--ink:#f4f1ec;--mut:#8f8b83;--line:#232325;--card:#121214}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.7 'IBM Plex Sans Arabic','Inter',sans-serif;-webkit-font-smoothing:antialiased}
+html[data-l=en] body{font-family:'Inter','IBM Plex Sans Arabic',sans-serif}
+header{position:fixed;top:0;inset-inline:0;z-index:30;background:linear-gradient(180deg,rgba(10,10,11,.96),rgba(10,10,11,.72));backdrop-filter:blur(6px)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
+.logo{font:600 14px/1 'Inter',sans-serif;letter-spacing:4px;text-transform:uppercase}
+.rt{display:flex;gap:8px;align-items:center}
+.lt{height:32px;padding-inline:10px;border:1px solid var(--line);border-radius:2px;font:500 11px/1 'Inter',sans-serif;letter-spacing:1.4px;color:var(--ink)}
+.hire{height:32px;padding-inline:14px;background:var(--ink);color:#0a0a0b;font:600 11px/1 'Inter',sans-serif;letter-spacing:1.4px;display:inline-flex;align-items:center;border-radius:2px}
+.hero{padding-block:104px 0}
+.eyebrow{font:500 10.5px/1 'Inter',sans-serif;letter-spacing:3.4px;text-transform:uppercase;color:var(--mut)}
+h1{font-size:clamp(33px,10vw,72px);line-height:1.06;margin:16px 0 16px;font-weight:600;letter-spacing:-1.2px;max-width:14ch}
+h1 em{font-style:italic;font-family:'Playfair Display',serif;font-weight:400}
+.hero p{color:var(--mut);max-width:38ch;font-size:15px}
+.links{display:flex;gap:18px;margin-top:22px;font:500 12px/1 'Inter',sans-serif;letter-spacing:1.6px;text-transform:uppercase}
+.links a{border-bottom:1px solid #3a3a3c;padding-bottom:5px}
+.heroshot{margin-top:34px;aspect-ratio:3/2;position:relative;overflow:hidden;border-radius:2px}
+.heroshot svg{width:100%;height:100%}
+.cap{font:400 11px/1.5 'Inter',sans-serif;color:#6d6961;letter-spacing:.6px;margin-top:9px}
+.s{padding-block:46px 4px}
+.shead{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:18px}
+.shead h2{font-size:clamp(19px,5vw,27px);font-weight:600;letter-spacing:-.4px;line-height:1.3}
+.shead span{font:500 10.5px/1 'Inter',sans-serif;letter-spacing:2.6px;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+.chips{display:flex;gap:7px;overflow-x:auto;margin-bottom:16px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:32px;padding-inline:13px;border:1px solid var(--line);border-radius:99px;color:var(--mut);font:500 11.5px/1 'Inter',sans-serif;letter-spacing:1px;text-transform:uppercase;white-space:nowrap;background:none}
+.chip.on{background:var(--ink);color:#0a0a0b;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:10px}}
+.tile{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--card);cursor:zoom-in}
+.tile.hide{display:none}
+.tile svg{width:100%;height:100%;transition:transform .5s}
+.tile:hover svg{transform:scale(1.04)}
+.tile figcaption{position:absolute;inset-inline:0;bottom:0;padding:9px 10px;font:500 10.5px/1.4 'Inter',sans-serif;letter-spacing:1.2px;text-transform:uppercase;background:linear-gradient(0deg,rgba(0,0,0,.72),transparent)}
+.svc{border-top:1px solid var(--line)}
+.sv{display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding:17px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.sv h3{font-size:16.5px;font-weight:600;line-height:1.35}
+.sv p{grid-column:1/-1;color:var(--mut);font-size:13px;line-height:1.6}
+.sv b{font:500 14px/1 'Inter',sans-serif;color:var(--ink);white-space:nowrap}
+.about{display:grid;gap:20px;padding-block:46px 10px}
+@media(min-width:760px){.about{grid-template-columns:1fr 1fr;align-items:center;gap:40px}}
+.about p{color:var(--mut);font-size:14.5px;line-height:1.8}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.stats b{display:block;font:600 22px/1.1 'Inter',sans-serif;letter-spacing:-.5px}
+.stats span{font:400 10.5px/1.4 'Inter',sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--mut)}
+.cta{padding-block:56px 40px;text-align:center;border-top:1px solid var(--line);margin-top:40px}
+.cta h2{font-size:clamp(24px,7vw,40px);line-height:1.15;font-weight:600;letter-spacing:-.8px;max-width:20ch;margin:0 auto 14px}
+.cta a{display:inline-flex;align-items:center;height:46px;padding-inline:24px;background:var(--ink);color:#0a0a0b;font:600 12px/1 'Inter',sans-serif;letter-spacing:1.8px;text-transform:uppercase;border-radius:2px}
+.cta small{display:block;margin-top:14px;color:#6d6961;font:400 11.5px/1.6 'Inter',sans-serif;letter-spacing:.8px}
+footer{border-top:1px solid var(--line);padding-block:20px;text-align:center;color:#5f5b54;font:400 10.5px/1.8 'Inter',sans-serif;letter-spacing:1.2px;text-transform:uppercase}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(6,6,7,.96);display:none;place-items:center;padding:20px}
+.lb.on{display:grid}
+.lb figure{max-width:520px;width:100%}
+.lb svg{width:100%;height:auto;border-radius:2px}
+.lb figcaption{color:var(--mut);font:400 11.5px/1.6 'Inter',sans-serif;letter-spacing:1.2px;text-transform:uppercase;margin-top:10px;text-align:center}
+.lbx{position:absolute;top:14px;inset-inline-end:16px;width:38px;height:38px;border:1px solid #333;border-radius:50%;color:var(--ink);font:300 18px/1 'Inter',sans-serif}
+</style>
+</head>
+<body>
+
+<header><div class="wrap bar"><div class="logo">Noor</div><div class="rt"><button class="lt" type="button"><span lang="ar">EN</span><span lang="en">عربي</span></button><a class="hire" href="#contact"><span lang="ar">احجز</span><span lang="en">Book</span></a></div></div></header>
+<main>
+<section class="wrap hero"><div class="eyebrow"><span lang="ar">الإسكندرية · تصوير أفراح وبورتريه</span><span lang="en">Alexandria · weddings and portraits</span></div><h1><span lang="ar">بنحكي حكايتك <em>بالضوء</em></span><span lang="en">We tell your story <em>in light</em></span></h1><p><span lang="ar">مصوّرة أفراح وبورتريه. شغل هادي، ألوان دافية، وتفاصيل بتفضل معاك سنين.</span><span lang="en">Wedding and portrait photographer. Quiet work, warm colour, and details that stay with you for years.</span></p>
+<div class="links"><a href="#work"><span lang="ar">أعمالي</span><span lang="en">Selected work</span></a><a href="#contact"><span lang="ar">احجز جلسة</span><span lang="en">Book a shoot</span></a></div>
+<div class="heroshot"><svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="ghero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#211d1c"/><stop offset="1" stop-color="#3f3229"/></linearGradient></defs><rect width="200" height="250" fill="url(#ghero)"/><circle cx="100" cy="86" r="30" fill="#d9c6ae" opacity=".55"/><path d="M40 250c0-46 26-74 60-74s60 28 60 74z" fill="hero" opacity=".45"/><path d="M0 138 L200 168" stroke="#ffffff" stroke-width="1" opacity=".35"/><rect x="14" y="14" width="26" height="1" fill="#d9c6ae" opacity=".6"/></svg></div><div class="cap"><span lang="ar">مريم و يوسف · الإسكندرية، ٢٠٢٦</span><span lang="en">Mariam & Youssef · Alexandria, 2026</span></div></section>
+<section class="s" id="work"><div class="wrap"><div class="shead"><h2><span lang="ar">مختارات من الشغل</span><span lang="en">Selected work</span></h2><span><span lang="ar">٢٠٢٤ — ٢٠٢٦</span><span lang="en">2024 — 2026</span></span></div>
+<div class="chips" id="ch"><button class="chip on" type="button" data-f="all"><span lang="ar">الكل</span><span lang="en">All</span></button><button class="chip" type="button" data-f="wed"><span lang="ar">أفراح</span><span lang="en">Weddings</span></button><button class="chip" type="button" data-f="port"><span lang="ar">بورتريه</span><span lang="en">Portraits</span></button><button class="chip" type="button" data-f="prod"><span lang="ar">منتجات</span><span lang="en">Product</span></button></div><div class="grid" id="gr"><figure class="tile" data-cat="wed"><svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g#d8c7b4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2320"/><stop offset="1" stop-color="#4a3a30"/></linearGradient></defs><rect width="200" height="250" fill="url(#g#d8c7b4)"/><circle cx="100" cy="86" r="30" fill="#d8c7b4" opacity=".55"/><path d="M40 250c0-46 26-74 60-74s60 28 60 74z" fill="#d8c7b4" opacity=".45"/><path d="M0 149 L200 179" stroke="#ffffff" stroke-width="1" opacity=".35"/><rect x="14" y="14" width="26" height="1" fill="#d8c7b4" opacity=".6"/></svg><figcaption><span lang="ar">فرح مريم و يوسف</span><span lang="en">Mariam & Youssef wedding</span></figcaption></figure><figure class="tile" data-cat="wed"><svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g#9fb6c9" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d2630"/><stop offset="1" stop-color="#2f4358"/></linearGradient></defs><rect width="200" height="250" fill="url(#g#9fb6c9)"/><circle cx="100" cy="86" r="30" fill="#9fb6c9" opacity=".55"/><path d="M40 250c0-46 26-74 60-74s60 28 60 74z" fill="#9fb6c9" opacity=".45"/><path d="M0 162 L200 192" stroke="#ffffff" stroke-width="1" opacity=".35"/><rect x="14" y="14" width="26" height="1" fill="#9fb6c9" opacity=".6"/></svg><figcaption><span lang="ar">حفل زفاف · فور سيزونز</span><span lang="en">Wedding · Four Seasons</span></figcaption></figure><figure class="tile" data-cat="port"><svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g#e0c9a6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c2420"/><stop offset="1" stop-color="#5a4433"/></linearGradient></defs><rect width="200" height="250" fill="url(#g#e0c9a6)"/><circle cx="100" cy="86" r="30" fill="#e0c9a6" opacity=".55"/><path d="M40 250c0-46 26-74 60-74s60 28 60 74z" fill="#e0c9a6" opacity=".45"/><path d="M0 165 L200 195" stroke="#ffffff" stroke-width="1" opacity=".35"/><rect x="14" y="14" width="26" height="1" fill="#e0c9a6" opacity=".6"/></svg><figcaption><span lang="ar">بورتريه استوديو</span><span lang="en">Studio portrait</span></figcaption></figure><figure class="tile" data-cat="port"><svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g#c3c8cf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22252a"/><stop offset="1" stop-color="#3a4048"/></linearGradient></defs><rect width="200" height="250" fill="url(#g#c3c8cf)"/><circle cx="100" cy="86" r="30" fill="#c3c8cf" opacity=".55"/><path d="M40 250c0-46 26-74 60-74s60 28 60 74z" fill="#c3c8cf" opacity=".45"/><path d="M0 129 L200 159" stroke="#ffffff" stroke-width="1" opacity=".35"/><rect x="14" y="14" width="26" height="1" fill="#c3c8cf" opacity=".6"/></svg><figcaption><span lang="ar">بورتريه طبيعي</span><span lang="en">Natural light portrait</span></figcaption></figure><figure class="tile" data-cat="prod"><svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g#b8cbb9" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#232a26"/><stop offset="1" stop-color="#37473d"/></linearGradient></defs><rect width="200" height="250" fill="url(#g#b8cbb9)"/><circle cx="100" cy="86" r="30" fill="#b8cbb9" opacity=".55"/><path d="M40 250c0-46 26-74 60-74s60 28 60 74z" fill="#b8cbb9" opacity=".45"/><path d="M0 152 L200 182" stroke="#ffffff" stroke-width="1" opacity=".35"/><rect x="14" y="14" width="26" height="1" fill="#b8cbb9" opacity=".6"/></svg><figcaption><span lang="ar">تصوير منتجات</span><span lang="en">Product shoot</span></figcaption></figure><figure class="tile" data-cat="prod"><svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g#d3bcd0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2327"/><stop offset="1" stop-color="#463445"/></linearGradient></defs><rect width="200" height="250" fill="url(#g#d3bcd0)"/><circle cx="100" cy="86" r="30" fill="#d3bcd0" opacity=".55"/><path d="M40 250c0-46 26-74 60-74s60 28 60 74z" fill="#d3bcd0" opacity=".45"/><path d="M0 175 L200 205" stroke="#ffffff" stroke-width="1" opacity=".35"/><rect x="14" y="14" width="26" height="1" fill="#d3bcd0" opacity=".6"/></svg><figcaption><span lang="ar">عطر · حملة إعلانية</span><span lang="en">Perfume campaign</span></figcaption></figure></div></div></section>
+<section class="s"><div class="wrap"><div class="shead"><h2><span lang="ar">الخدمات والأسعار</span><span lang="en">Services & rates</span></h2><span><span lang="ar">أسعار تبدأ من</span><span lang="en">Rates from</span></span></div><div class="svc"><div class="sv"><h3><span lang="ar">الأفراح</span><span lang="en">Weddings</span></h3><b><span lang="ar">من ١٢٫٠٠٠</span><span lang="en">from 12,000</span></b><p><span lang="ar">تغطية يوم كامل من التحضير للرقصة الأخيرة، مع ألبوم مطبوع وفيديو قصير.</span><span lang="en">Full-day coverage from prep to the last dance, with a printed album and a short film.</span></p></div><div class="sv"><h3><span lang="ar">بورتريه</span><span lang="en">Portraits</span></h3><b><span lang="ar">من ٢٫٥٠٠</span><span lang="en">from 2,500</span></b><p><span lang="ar">جلسة ساعة في الاستوديو أو في مكانك، مع ١٥ صورة معدّلة.</span><span lang="en">A one-hour session in the studio or your place, with 15 edited images.</span></p></div><div class="sv"><h3><span lang="ar">منتجات وبراند</span><span lang="en">Product & brand</span></h3><b><span lang="ar">من ٣٫٥٠٠</span><span lang="en">from 3,500</span></b><p><span lang="ar">تصوير منتجات للسوشيال والمتاجر، بخلفيات وأسلوب ثابت للبراند.</span><span lang="en">Product photography for social and stores, with consistent brand styling.</span></p></div></div></div></section>
+<section class="about"><div class="wrap" style="display:contents"></div><div class="wrap"><div><div class="shead"><h2><span lang="ar">مين وراء الكاميرا</span><span lang="en">Behind the camera</span></h2></div><p><span lang="ar">اسمي نور، بصوّر من ٢٠١٦. بدأت بأفراح العيلة وبقيت أصوّر ٣٠ فرح في السنة.</span><span lang="en">I am Noor, shooting since 2016. I started with family weddings and now cover about 30 a year.</span></p><p style="margin-top:10px"><span lang="ar">شغلي بيعتمد على الضوء الطبيعي واللحظات اللي محدش شافها، مش البوزات.</span><span lang="en">My work leans on natural light and the moments nobody noticed, not poses.</span></p></div>
+<div><div class="stats"><div><b><span lang="ar">١٢٠+</span><span lang="en">120+</span></b><span><span lang="ar">فرح</span><span lang="en">weddings</span></span></div><div><b><span lang="ar">٩</span><span lang="en">9</span></b><span><span lang="ar">سنين</span><span lang="en">years</span></span></div><div><b><span lang="ar">٣</span><span lang="en">3</span></b><span><span lang="ar">جوائز</span><span lang="en">awards</span></span></div></div></div></div></section>
+<section class="cta" id="contact"><div class="wrap"><h2><span lang="ar">فاضي في أجندتك يوم؟ خلينا نتكلم</span><span lang="en">Got a date in mind? Let us talk</span></h2><a href="mailto:hello@noor.studio"><span lang="ar">ابعت إيميل</span><span lang="en">Send an email</span></a><small><span lang="ar">hello@noor.studio · بنرد خلال يوم</span><span lang="en">hello@noor.studio · replies within a day</span></small></div></section>
+</main><footer><div class="wrap"><span lang="ar">نور استوديو · الإسكندرية</span><span lang="en">Noor Studio · Alexandria</span></div></footer>
+<div class="lb" id="lb"><button class="lbx" type="button" id="lbx">&times;</button><figure id="lbf"></figure></div>
+
+<script>(function(){var h=document.documentElement,K='lang-'+h.dataset.slug;
+function set(l,save){h.dataset.l=l;h.lang=l;h.dir=l=='ar'?'rtl':'ltr';if(save){try{localStorage.setItem(K,l)}catch(e){}}
+document.title=h.getAttribute('data-title-'+l)||document.title;
+document.querySelectorAll('[data-ph-ar]').forEach(function(e){e.placeholder=e.getAttribute('data-ph-'+l)});
+document.querySelectorAll('option[data-ar]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
+document.dispatchEvent(new CustomEvent('langchange',{detail:l}))}
+var s=null;try{s=localStorage.getItem(K)}catch(e){}
+var q=location.hash.replace('#','');var l0=(q=='en'||q=='ar')?q:(s||((navigator.language||'ar').slice(0,2)=='ar'?'ar':'en'));
+window.__setLang=set;set(l0,false);
+document.querySelectorAll('.lt').forEach(function(b){b.addEventListener('click',function(){set(h.dataset.l=='ar'?'en':'ar',true)})})})();
+window.T=function(o){return '<span lang="ar">'+o[0]+'</span><span lang="en">'+o[1]+'</span>'};
+
+var tiles=[].slice.call(document.querySelectorAll('.tile')),ch=[].slice.call(document.querySelectorAll('.chip'));
+ch.forEach(function(c){c.addEventListener('click',function(){ch.forEach(function(x){x.classList.remove('on')});c.classList.add('on');
+var f=c.dataset.f;tiles.forEach(function(t){t.classList.toggle('hide',f!='all'&&t.dataset.cat!=f)})})});
+var lb=document.getElementById('lb'),lbf=document.getElementById('lbf');
+tiles.forEach(function(t){t.addEventListener('click',function(){lbf.innerHTML=t.innerHTML;lb.classList.add('on')})});
+document.getElementById('lbx').addEventListener('click',function(){lb.classList.remove('on')});
+lb.addEventListener('click',function(e){if(e.target===lb)lb.classList.remove('on')});
+</script>
+</body></html>
